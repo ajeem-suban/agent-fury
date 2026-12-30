@@ -1,0 +1,19 @@
+# The ONLY source of facts for resumes and letters. Check every line before first use.
+contact:                     # never sent to any LLM
+  name: "Ajeem"
+  email: "CHANGE_ME"
+  phone: "CHANGE_ME"
+  links: ["github.com/ajeem-suban", "huggingface.co/AJEEM-7"]
+summary: "Second-year B.Tech AI & Data Science student building Tamil NLP and retrieval systems in Python."
+education:
+  - "B.Tech AI & Data Science, Dhanalakshmi Srinivasan University, Perambalur (2024-2028). CGPA 6.72"
+skills: ["Python", "FastAPI", "React", "ChromaDB", "RAG", "Sentence Transformers", "IndicTrans2", "Git", "GitHub Actions"]
+projects:
+  - name: "TAMIL-AI.ME"
+    bullets:
+      - "Built a FastAPI backend for Tamil semantic search over a ChromaDB corpus of 4,592 entries."
+      - "Used multilingual MiniLM sentence embeddings for retrieval, with a React front end."
+  - name: "Daily News Bot"
+    bullets:
+      - "Built a Telegram bot that summarizes multi-category RSS news every morning using GitHub Actions."
+      - "Added Gemini to Groq fallback and deduplication of already sent items."

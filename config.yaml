@@ -1,0 +1,27 @@
+# Edit this file to control what the agent looks for.
+roles: ["AI", "Machine Learning", "NLP", "LLM", "Data Science", "Python", "Backend"]
+locations: ["remote", "work from home", "chennai", "coimbatore", "bangalore", "bengaluru", "trichy"]
+exclude: ["senior", "staff", "principal", "lead", "manager", "director", "registration fee"]
+min_stipend_monthly: 0      # INR. Jobs with no stated pay are kept.
+min_score: 65               # 0-100. Alerts are sent only at or above this.
+max_scored_per_run: 20
+max_alerts_per_run: 5
+
+gmail:
+  days: 2
+  senders: ["naukri.com", "indeed.com", "internshala.com"]
+
+# Public job boards. Add the company's board slug from its careers page URL.
+greenhouse: []              # boards.greenhouse.io/<slug>
+lever: []                   # jobs.lever.co/<slug>
+
+# Tried in order. A provider with no API key set is skipped.
+providers:
+  - {name: gemini, key: GEMINI_API_KEY, model: gemini-3.8-flash,
+     url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"}
+  - {name: groq, key: GROQ_API_KEY, model: openai/gpt-oss-120b,
+     url: "https://api.groq.com/openai/v1/chat/completions"}
+  - {name: openrouter, key: OPENROUTER_API_KEY, model: openrouter/free,
+     url: "https://openrouter.ai/api/v1/chat/completions"}
+  - {name: mistral, key: MISTRAL_API_KEY, model: mistral-small-latest,
+     url: "https://api.mistral.ai/v1/chat/completions"}
